@@ -51,6 +51,8 @@ id: ID of the url you want to access. required.
 password: password for url (if protected). optional.
 type: Response type (json|xml). optional, default: json.
 Example:
+[http://ulvis.net/API/read/get?id=P&password=0000&type=xml](http://ulvis.net/API/read/get?id=P&password=0000&type=json)
+json Response :
 
 [http://ulvis.net/API/read/get?id=P&password=0000&type=xml](http://ulvis.net/API/read/get?id=P&password=0000&type=xml)
 XML Response example:
