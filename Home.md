@@ -1,5 +1,5 @@
 [http://ulvis.net](Free URL Shortener API)
-Shortener at [http;//ulvis.net](ulvis.net)is a service that takes long URLs and squeezes them into fewer characters to make a link that is easier to share, tweet, or email to friends. Users can create these short links through the web interface at [ulvis.net](http://ulvis.net) , or they can programatically create them through the URL Shortener API. 
+Shortener at [http;//ulvis.net](ulvis.net) is a service that takes long URLs and squeezes them into fewer characters to make a link that is easier to share, tweet, or email to friends. Users can create these short links through the web interface at [ulvis.net](http://ulvis.net) , or they can programatically create them through the URL Shortener API. 
 Simple API
 GET requests: [http://ulvis.net/api.php?url=YOUR-LONG-URL&custom=YOUR-CUSTOM-NAME](http://ulvis.net/api.php?url=YOUR-LONG-URL&custom=YOUR-CUSTOM-NAME)
 [http://ulvis.net/P](http://ulvis.net/P)        
